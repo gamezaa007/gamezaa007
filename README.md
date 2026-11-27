@@ -39,11 +39,11 @@
 <!-- ✏️ แก้ข้อความในช่องขวาของแต่ละแถว (เพิ่ม/ลบแถวได้) -->
 | หัวข้อ | รายละเอียด |
 |---|---|
-| 🎓 **การศึกษา** | Suranaree University Of technology / Institute of Science / Computer Science |
-| 🔭 **กำลังทำ** | Continue I have idea to homelab |
-| 🌱 **กำลังเรียน** | All model for CS |
-| 🎯 **เป้าหมาย** | Network Administrator / Network Engineer |
-| ⚡ **เรื่องสนุก** | I don't have hobbies because everything is hobbies |
+| 🎓 **การศึกษา** | B.Sc. Computer Science, Institute of Science, Suranaree University of Technology (SUT) |
+| 🔭 **กำลังทำ** | Planning and building my own homelab |
+| 🌱 **กำลังเรียน** | Core Computer Science courses, from programming to networking |
+| 🎯 **เป้าหมาย** | Becoming a Network Administrator / Network Engineer |
+| ⚡ **เรื่องสนุก** | I don't have a hobby, because everything is my hobby 😄 |
 
 <!-- ── ส่วนที่ 3: เครื่องมือที่ใช้ ─────────────────────────── -->
 ## 🛠️ ภาษาและเครื่องมือ
