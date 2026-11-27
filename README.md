@@ -51,20 +51,24 @@
 <!-- ✏️ เพิ่ม/ลบไอคอน: แก้รายชื่อหลัง i= คั่นด้วยจุลภาค
      ดูชื่อที่ใช้ได้ทั้งหมด: https://skillicons.dev  -->
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,git,github,vscode&perline=8" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,flask,html,css,js,php,git,github,vscode&perline=10" alt="skills" />
 </p>
 
 <!-- ── ส่วนที่ 4: ผลงาน ───────────────────────────────────── -->
 ## 🚀 ผลงานเด่น
 
-<!-- ✏️ หนึ่งแถว = หนึ่งผลงาน  |  ชื่อ (ใส่ลิงก์) | ทำอะไร | ใช้อะไรทำ |
-     หมายเหตุ: repo ที่เป็น Private คนอื่นจะกดลิงก์เข้าไปไม่ได้ -->
-| โปรเจกต์ | ทำอะไร | ใช้อะไรทำ |
-|---|---|---|
-| [**claude-api-chat**](https://github.com/gamezaa007/claude-api-chat) | แชตบอตที่เชื่อมต่อ Claude API | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| [**LAB-SOFTWARE**](https://github.com/gamezaa007/LAB-SOFTWARE) | แบบฝึกหัดและแล็บวิชาซอฟต์แวร์ | ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) |
-| [**LAB-WEB-DEV**](https://github.com/gamezaa007/LAB-WEB-DEV) | แล็บพัฒนาเว็บไซต์ | ![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white) |
-| [**LAB-DATA**](https://github.com/gamezaa007/LAB-DATA) | แล็บด้านข้อมูล | ![Data](https://img.shields.io/badge/-Data-150458?logo=pandas&logoColor=white) |
+<!-- ✏️ หนึ่งการ์ด = หนึ่ง repo (ต้องเป็น Public) เปลี่ยนชื่อ repo ได้ที่ repo=... และในลิงก์ href
+     การ์ดดึงคำอธิบาย ภาษา และดาวจาก GitHub ให้อัตโนมัติ -->
+<div align="center">
+
+<a href="https://github.com/gamezaa007/claude-api-chat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamezaa007&repo=claude-api-chat&hide_border=true&bg_color=0B1026&title_color=A5B4FC&text_color=CBD5E1&icon_color=22D3EE&border_radius=12" alt="claude-api-chat" width="48%" /></a>
+<a href="https://github.com/gamezaa007/homelab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamezaa007&repo=homelab&hide_border=true&bg_color=0B1026&title_color=A5B4FC&text_color=CBD5E1&icon_color=22D3EE&border_radius=12" alt="homelab" width="48%" /></a>
+<a href="https://github.com/gamezaa007/LAB-SOFTWARE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamezaa007&repo=LAB-SOFTWARE&hide_border=true&bg_color=0B1026&title_color=A5B4FC&text_color=CBD5E1&icon_color=22D3EE&border_radius=12" alt="LAB-SOFTWARE" width="48%" /></a>
+<!-- LAB-WEB-DEV ยังเป็น Private: เปลี่ยนเป็น Public แล้วลบบรรทัดคอมเมนต์ครอบด้านล่างนี้ออก
+<a href="https://github.com/gamezaa007/LAB-WEB-DEV"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamezaa007&repo=LAB-WEB-DEV&hide_border=true&bg_color=0B1026&title_color=A5B4FC&text_color=CBD5E1&icon_color=22D3EE&border_radius=12" alt="LAB-WEB-DEV" width="48%" /></a>
+-->
+
+</div>
 
 <!-- ── ส่วนที่ 4.5: เส้นทางการเรียนรู้ ──────────────────────── -->
 ## 🗺️ เส้นทางสู่ Network Engineer
@@ -74,25 +78,20 @@
 - [ ] **Networking พื้นฐาน**: OSI Model, TCP/IP, Subnetting, VLAN
 - [ ] **Linux**: ใช้งาน command line และดูแล server ได้
 - [ ] **CCNA**: สอบใบรับรอง Cisco Certified Network Associate
-- [ ] **Homelab**: ตั้ง router / firewall / server ไว้ทดลองเองที่บ้าน
+- [ ] **Homelab**: ตั้ง router / firewall / server ไว้ทดลองเองที่บ้าน → [ดูความคืบหน้า](https://github.com/gamezaa007/homelab)
 - [ ] **Automation**: ใช้ Python / Ansible จัดการอุปกรณ์เครือข่ายอัตโนมัติ
 
-<!-- ── ส่วนที่ 5: สถิติ (ปิดไว้ก่อน) ─────────────────────────
-  ตอนนี้ repo ทั้งหมดเป็น Private การ์ดสถิติจึงขึ้นเลข 0
-  ✏️ เมื่อมี repo แบบ Public แล้ว ให้ลบ 2 บรรทัดที่เขียนว่า "ส่วนสถิติ" (บรรทัดเปิดและปิด) ด้านล่างออก
--->
-<!-- ส่วนสถิติ
+<!-- ── ส่วนที่ 5: สถิติ (อัปเดตเองอัตโนมัติ ไม่ต้องแก้) ─────────── -->
 ## 📊 สถิติบน GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gamezaa007&show_icons=true&count_private=true&hide_border=true&theme=transparent&title_color=4F46E5&icon_color=06B6D4&text_color=6B7280" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gamezaa007&layout=compact&hide_border=true&theme=transparent&title_color=4F46E5&text_color=6B7280" alt="top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gamezaa007&show_icons=true&hide_border=true&bg_color=0B1026&title_color=A5B4FC&text_color=CBD5E1&icon_color=22D3EE&border_radius=12" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gamezaa007&layout=compact&hide_border=true&bg_color=0B1026&title_color=A5B4FC&text_color=CBD5E1&border_radius=12" alt="Top languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gamezaa007&hide_border=true&background=00000000&ring=4F46E5&fire=06B6D4&currStreakLabel=4F46E5&sideLabels=6B7280&dates=9CA3AF&currStreakNum=6B7280&sideNums=6B7280" alt="streak" />
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=gamezaa007&bg_color=0B1026&color=CBD5E1&line=22D3EE&point=F472B6&area=true&area_color=6366F1&hide_border=true&radius=12&title_color=A5B4FC" alt="Contribution graph" />
 
 </div>
-ส่วนสถิติ -->
 
 <!-- ── ส่วนท้าย ───────────────────────────────────────────── -->
 <img src="assets/footer.svg" width="100%" alt="thanks for visiting" />
