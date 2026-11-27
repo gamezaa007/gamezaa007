@@ -64,9 +64,7 @@
 <a href="https://github.com/gamezaa007/claude-api-chat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamezaa007&repo=claude-api-chat&hide_border=true&bg_color=0B1026&title_color=A5B4FC&text_color=CBD5E1&icon_color=22D3EE&border_radius=12" alt="claude-api-chat" width="48%" /></a>
 <a href="https://github.com/gamezaa007/homelab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamezaa007&repo=homelab&hide_border=true&bg_color=0B1026&title_color=A5B4FC&text_color=CBD5E1&icon_color=22D3EE&border_radius=12" alt="homelab" width="48%" /></a>
 <a href="https://github.com/gamezaa007/LAB-SOFTWARE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamezaa007&repo=LAB-SOFTWARE&hide_border=true&bg_color=0B1026&title_color=A5B4FC&text_color=CBD5E1&icon_color=22D3EE&border_radius=12" alt="LAB-SOFTWARE" width="48%" /></a>
-<!-- LAB-WEB-DEV ยังเป็น Private: เปลี่ยนเป็น Public แล้วลบบรรทัดคอมเมนต์ครอบด้านล่างนี้ออก
 <a href="https://github.com/gamezaa007/LAB-WEB-DEV"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamezaa007&repo=LAB-WEB-DEV&hide_border=true&bg_color=0B1026&title_color=A5B4FC&text_color=CBD5E1&icon_color=22D3EE&border_radius=12" alt="LAB-WEB-DEV" width="48%" /></a>
--->
 
 </div>
 
