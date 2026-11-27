@@ -20,7 +20,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Chakra+Petch&weight=500&size=20&duration=3000&pause=1500&color=06B6D4&center=true&vCenter=true&width=600&height=40&lines=Computer+Science+@+SUT;Future+Network+Engineer;Homelab+Enthusiast" alt="Computer Science @ SUT • Future Network Engineer • Homelab Enthusiast" />
 
 <!-- ✏️ ประโยคแนะนำตัวสั้น ๆ 1 บรรทัด -->
-### สวัสดีครับ 👋 ผมชื่อ Settapong
+### สวัสดีครับ 👋 ผมชื่อ Settapong Panpila
 
 <!-- ✏️ ลิงก์ติดต่อ: เปลี่ยน URL ในวงเล็บ (...) ท้ายแต่ละปุ่ม และลบปุ่มที่ไม่ใช้ได้เลย
      (ข้อความบนปุ่มให้ใช้ภาษาอังกฤษ ภาษาไทยจะแสดงผลเพี้ยน) -->
