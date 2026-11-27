@@ -1,0 +1,77 @@
+<!--
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  วิธีแก้ไฟล์นี้                                                 ║
+  ║  • หาคำว่า ✏️ แล้วแก้ข้อความที่อยู่ใต้มัน                          ║
+  ║  • ส่วนไหนไม่อยากใช้ ลบทั้งก้อนตั้งแต่ "── ส่วนที่ X" ถึงก้อนถัดไป      ║
+  ║  • ข้อความสีเทาแบบนี้ (คอมเมนต์) จะไม่แสดงบนหน้าเว็บ                ║
+  ╚══════════════════════════════════════════════════════════════╝
+-->
+
+<!-- ── ส่วนที่ 1: หัวกระดาษ ───────────────────────────────── -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=170&section=header&text=Real%20Game&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Student%20Developer%20%E2%80%A2%20C%2B%2B%20%E2%80%A2%20Python%20%E2%80%A2%20Web&descAlignY=60&descSize=16" width="100%" alt="header" />
+<!-- ✏️ เปลี่ยนชื่อ: แก้ text=Real%20Game  (%20 = เว้นวรรค)
+     ✏️ เปลี่ยนคำโปรย: แก้ desc=...       (%E2%80%A2 = จุด •, %2B = +) -->
+
+<!-- ✏️ ประโยคแนะนำตัวสั้น ๆ 1 บรรทัด -->
+### สวัสดีครับ 👋 ผมชื่อ Game — ชอบเขียนโค้ดและสร้างของที่ใช้งานได้จริง
+
+<!-- ✏️ ลิงก์ติดต่อ: เปลี่ยน URL ในวงเล็บ (...) ท้ายแต่ละปุ่ม และลบปุ่มที่ไม่ใช้ได้เลย
+     (ข้อความบนปุ่มให้ใช้ภาษาอังกฤษ ภาษาไทยจะแสดงผลเพี้ยน) -->
+[![GitHub](https://img.shields.io/badge/GitHub-gamezaa007-181717?style=for-the-badge&logo=github)](https://github.com/gamezaa007) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com) [![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/your-page)
+
+</div>
+
+<!-- ── ส่วนที่ 2: เกี่ยวกับฉัน ─────────────────────────────── -->
+## 🧑‍💻 เกี่ยวกับฉัน
+
+<!-- ✏️ แก้ข้อความในช่องขวาของแต่ละแถว (เพิ่ม/ลบแถวได้) -->
+| หัวข้อ | รายละเอียด |
+|---|---|
+| 🎓 **การศึกษา** | ชื่อมหาวิทยาลัย / คณะ / สาขา |
+| 🔭 **กำลังทำ** | โปรเจกต์ที่กำลังทำอยู่ตอนนี้ |
+| 🌱 **กำลังเรียน** | สิ่งที่กำลังศึกษาเพิ่ม เช่น AI, Web Framework |
+| 🎯 **เป้าหมาย** | อยากเป็นอะไร / อยากทำงานด้านไหน |
+| ⚡ **เรื่องสนุก** | งานอดิเรกหรือเรื่องเล็ก ๆ เกี่ยวกับตัวเอง |
+
+<!-- ── ส่วนที่ 3: เครื่องมือที่ใช้ ─────────────────────────── -->
+## 🛠️ ภาษาและเครื่องมือ
+
+<!-- ✏️ เพิ่ม/ลบไอคอน: แก้รายชื่อหลัง i= คั่นด้วยจุลภาค
+     ดูชื่อที่ใช้ได้ทั้งหมด: https://skillicons.dev  -->
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,git,github,vscode&perline=8" alt="skills" />
+</p>
+
+<!-- ── ส่วนที่ 4: ผลงาน ───────────────────────────────────── -->
+## 🚀 ผลงานเด่น
+
+<!-- ✏️ หนึ่งแถว = หนึ่งผลงาน  |  ชื่อ (ใส่ลิงก์) | ทำอะไร | ใช้อะไรทำ |
+     หมายเหตุ: repo ที่เป็น Private คนอื่นจะกดลิงก์เข้าไปไม่ได้ -->
+| โปรเจกต์ | ทำอะไร | ใช้อะไรทำ |
+|---|---|---|
+| [**claude-api-chat**](https://github.com/gamezaa007/claude-api-chat) | แชตบอตที่เชื่อมต่อ Claude API | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
+| [**LAB-SOFTWARE**](https://github.com/gamezaa007/LAB-SOFTWARE) | แบบฝึกหัดและแล็บวิชาซอฟต์แวร์ | ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) |
+| [**LAB-WEB-DEV**](https://github.com/gamezaa007/LAB-WEB-DEV) | แล็บพัฒนาเว็บไซต์ | ![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white) |
+| [**LAB-DATA**](https://github.com/gamezaa007/LAB-DATA) | แล็บด้านข้อมูล | ![Data](https://img.shields.io/badge/-Data-150458?logo=pandas&logoColor=white) |
+
+<!-- ── ส่วนที่ 5: สถิติ (ปิดไว้ก่อน) ─────────────────────────
+  ตอนนี้ repo ทั้งหมดเป็น Private การ์ดสถิติจึงขึ้นเลข 0
+  ✏️ เมื่อมี repo แบบ Public แล้ว ให้ลบ 2 บรรทัดที่เขียนว่า "ส่วนสถิติ" (บรรทัดเปิดและปิด) ด้านล่างออก
+-->
+<!-- ส่วนสถิติ
+## 📊 สถิติบน GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gamezaa007&show_icons=true&count_private=true&hide_border=true&theme=transparent&title_color=4F46E5&icon_color=06B6D4&text_color=6B7280" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gamezaa007&layout=compact&hide_border=true&theme=transparent&title_color=4F46E5&text_color=6B7280" alt="top languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=gamezaa007&hide_border=true&background=00000000&ring=4F46E5&fire=06B6D4&currStreakLabel=4F46E5&sideLabels=6B7280&dates=9CA3AF&currStreakNum=6B7280&sideNums=6B7280" alt="streak" />
+
+</div>
+ส่วนสถิติ -->
+
+<!-- ── ส่วนท้าย ───────────────────────────────────────────── -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:4F46E5&height=100&section=footer" width="100%" alt="footer" />
