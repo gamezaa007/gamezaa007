@@ -10,10 +10,15 @@
 <!-- ── ส่วนที่ 1: หัวกระดาษ ───────────────────────────────── -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=120&section=header" width="100%" alt="header" />
+<!-- แบนเนอร์ภาพเคลื่อนไหวธีมเครือข่าย อยู่ในไฟล์ assets/banner.svg -->
+<img src="assets/banner.svg" width="100%" alt="network banner" />
 
-<!-- ✏️ ชื่อ (ฟอนต์ Chakra Petch พิมพ์ทีละตัว): แก้ข้อความหลัง lines=  ใช้ + แทนเว้นวรรค -->
-<img src="https://readme-typing-svg.demolab.com?font=Chakra+Petch&weight=700&size=46&duration=2000&pause=100000&color=4F46E5&center=true&vCenter=true&repeat=false&width=500&height=70&lines=Real+Game" alt="Real Game" />
+<!-- ✏️ ชื่อ (ฟอนต์ Chakra Petch พิมพ์ทีละตัว): แก้ข้อความหลัง lines=  ใช้ + แทนเว้นวรรค
+     มี 2 บรรทัด: บรรทัดแรกสำหรับธีมมืด บรรทัดล่างสำหรับธีมสว่าง ให้แก้ทั้งสองบรรทัด -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Chakra+Petch&weight=700&size=46&duration=2000&pause=100000&color=A5B4FC&center=true&vCenter=true&repeat=false&width=500&height=70&lines=Real+Game" />
+  <img src="https://readme-typing-svg.demolab.com?font=Chakra+Petch&weight=700&size=46&duration=2000&pause=100000&color=4F46E5&center=true&vCenter=true&repeat=false&width=500&height=70&lines=Real+Game" alt="Real Game" />
+</picture>
 
 <!-- ✏️ คำโปรยที่สลับไปเรื่อย ๆ: แก้ข้อความหลัง lines=  คั่นแต่ละข้อความด้วย ;  ใช้ + แทนเว้นวรรค
      ✏️ เปลี่ยนฟอนต์: แก้ font=ชื่อฟอนต์จาก fonts.google.com (เช่น Kanit, Mitr, Orbitron) -->
@@ -22,9 +27,9 @@
 <!-- ✏️ ประโยคแนะนำตัวสั้น ๆ 1 บรรทัด -->
 ### สวัสดีครับ 👋 ผมชื่อ Settapong Panpila
 
-<!-- ✏️ ลิงก์ติดต่อ: เปลี่ยน URL ในวงเล็บ (...) ท้ายแต่ละปุ่ม และลบปุ่มที่ไม่ใช้ได้เลย
-     (ข้อความบนปุ่มให้ใช้ภาษาอังกฤษ ภาษาไทยจะแสดงผลเพี้ยน) -->
-[![GitHub](https://img.shields.io/badge/GitHub-gamezaa007-181717?style=for-the-badge&logo=github)](https://github.com/gamezaa007) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com) [![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/your-page)
+<!-- ✏️ ปุ่มอีเมล: ถ้าเปลี่ยนอีเมล ให้แก้ทั้งข้อความบนปุ่ม (ใช้ %40 แทน @) และใน mailto:
+     ปุ่ม Profile Views นับจำนวนคนเข้าชมให้อัตโนมัติ -->
+[![Email](https://img.shields.io/badge/Email-setthapong.segame%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:setthapong.segame@gmail.com) ![Profile views](https://komarev.com/ghpvc/?username=gamezaa007&label=PROFILE+VIEWS&color=6366F1&style=for-the-badge)
 
 </div>
 
@@ -61,6 +66,17 @@
 | [**LAB-WEB-DEV**](https://github.com/gamezaa007/LAB-WEB-DEV) | แล็บพัฒนาเว็บไซต์ | ![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white) |
 | [**LAB-DATA**](https://github.com/gamezaa007/LAB-DATA) | แล็บด้านข้อมูล | ![Data](https://img.shields.io/badge/-Data-150458?logo=pandas&logoColor=white) |
 
+<!-- ── ส่วนที่ 4.5: เส้นทางการเรียนรู้ ──────────────────────── -->
+## 🗺️ เส้นทางสู่ Network Engineer
+
+<!-- ✏️ ทำเสร็จข้อไหน เปลี่ยน [ ] เป็น [x]  จะขึ้นเครื่องหมายถูกให้อัตโนมัติ
+     เพิ่ม/ลบ/แก้ข้อได้ตามแผนของตัวเอง -->
+- [ ] **Networking พื้นฐาน**: OSI Model, TCP/IP, Subnetting, VLAN
+- [ ] **Linux**: ใช้งาน command line และดูแล server ได้
+- [ ] **CCNA**: สอบใบรับรอง Cisco Certified Network Associate
+- [ ] **Homelab**: ตั้ง router / firewall / server ไว้ทดลองเองที่บ้าน
+- [ ] **Automation**: ใช้ Python / Ansible จัดการอุปกรณ์เครือข่ายอัตโนมัติ
+
 <!-- ── ส่วนที่ 5: สถิติ (ปิดไว้ก่อน) ─────────────────────────
   ตอนนี้ repo ทั้งหมดเป็น Private การ์ดสถิติจึงขึ้นเลข 0
   ✏️ เมื่อมี repo แบบ Public แล้ว ให้ลบ 2 บรรทัดที่เขียนว่า "ส่วนสถิติ" (บรรทัดเปิดและปิด) ด้านล่างออก
@@ -79,4 +95,4 @@
 ส่วนสถิติ -->
 
 <!-- ── ส่วนท้าย ───────────────────────────────────────────── -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:4F46E5&height=100&section=footer" width="100%" alt="footer" />
+<img src="assets/footer.svg" width="100%" alt="thanks for visiting" />

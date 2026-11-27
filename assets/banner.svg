@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Animated network topology banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1026"/>
+      <stop offset="0.55" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#083344"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#A5B4FC" fill-opacity="0.18"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="300" rx="18"/></clipPath>
+
+    <!-- links -->
+    <path id="l1" d="M120 190 L270 95"/>
+    <path id="l2" d="M120 190 L400 215"/>
+    <path id="l3" d="M270 95 L400 215"/>
+    <path id="l4" d="M270 95 L560 120"/>
+    <path id="l5" d="M400 215 L560 120"/>
+    <path id="l6" d="M400 215 L700 230"/>
+    <path id="l7" d="M560 120 L700 230"/>
+    <path id="l8" d="M560 120 L820 80"/>
+    <path id="l9" d="M700 230 L960 180"/>
+    <path id="l10" d="M820 80 L960 180"/>
+    <path id="l11" d="M820 80 L1090 100"/>
+    <path id="l12" d="M960 180 L1090 100"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+
+    <!-- drifting glows -->
+    <circle cx="250" cy="120" r="260" fill="url(#glowA)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 120 40; 0 0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="950" cy="200" r="280" fill="url(#glowB)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -140 -30; 0 0" dur="17s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect width="1200" height="300" fill="url(#grid)"/>
+
+    <!-- light sweep -->
+    <rect x="-400" y="0" width="400" height="300" fill="url(#sweep)" transform="skewX(-20)">
+      <animate attributeName="x" values="-400;1600" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- link lines -->
+    <g stroke="#818CF8" stroke-opacity="0.45" stroke-width="2" fill="none" stroke-dasharray="6 6">
+      <use href="#l1"/><use href="#l2"/><use href="#l3"/><use href="#l4"/>
+      <use href="#l5"/><use href="#l6"/><use href="#l7"/><use href="#l8"/>
+      <use href="#l9"/><use href="#l10"/><use href="#l11"/><use href="#l12"/>
+      <animate attributeName="stroke-dashoffset" values="0;-24" dur="1.6s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- packets -->
+    <g>
+      <circle r="4.5" fill="#22D3EE"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#l1"/></animateMotion></circle>
+      <circle r="4.5" fill="#F472B6"><animateMotion dur="3.2s" begin="0.6s" repeatCount="indefinite"><mpath href="#l2"/></animateMotion></circle>
+      <circle r="4.5" fill="#A5B4FC"><animateMotion dur="2.8s" begin="1.1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#l3"/></animateMotion></circle>
+      <circle r="4.5" fill="#22D3EE"><animateMotion dur="3.6s" begin="0.3s" repeatCount="indefinite"><mpath href="#l4"/></animateMotion></circle>
+      <circle r="4.5" fill="#34D399"><animateMotion dur="2.2s" begin="1.4s" repeatCount="indefinite"><mpath href="#l5"/></animateMotion></circle>
+      <circle r="4.5" fill="#F472B6"><animateMotion dur="3.8s" begin="0.9s" repeatCount="indefinite"><mpath href="#l6"/></animateMotion></circle>
+      <circle r="4.5" fill="#A5B4FC"><animateMotion dur="2.6s" begin="0.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#l7"/></animateMotion></circle>
+      <circle r="4.5" fill="#22D3EE"><animateMotion dur="3s" begin="1.7s" repeatCount="indefinite"><mpath href="#l8"/></animateMotion></circle>
+      <circle r="4.5" fill="#34D399"><animateMotion dur="3.4s" begin="0.5s" repeatCount="indefinite"><mpath href="#l9"/></animateMotion></circle>
+      <circle r="4.5" fill="#F472B6"><animateMotion dur="2.5s" begin="1.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#l10"/></animateMotion></circle>
+      <circle r="4.5" fill="#22D3EE"><animateMotion dur="3.1s" begin="0.8s" repeatCount="indefinite"><mpath href="#l11"/></animateMotion></circle>
+      <circle r="4.5" fill="#A5B4FC"><animateMotion dur="2.9s" begin="0.1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#l12"/></animateMotion></circle>
+    </g>
+
+    <!-- nodes: pulse ring + body + label -->
+    <g font-family="ui-monospace, 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">
+      <g transform="translate(120 190)">
+        <circle r="8" fill="none" stroke="#22D3EE" stroke-width="2"><animate attributeName="r" values="8;24" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.7;0" dur="2.4s" repeatCount="indefinite"/></circle>
+        <circle r="9" fill="#0B1026" stroke="#22D3EE" stroke-width="2.5"/><circle r="3.5" fill="#22D3EE"/>
+        <text y="30">ISP</text>
+      </g>
+      <g transform="translate(270 95)">
+        <circle r="9" fill="#0B1026" stroke="#818CF8" stroke-width="2.5"/><circle r="3.5" fill="#818CF8"/>
+        <text y="-18">R1</text>
+      </g>
+      <g transform="translate(400 215)">
+        <circle r="9" fill="#0B1026" stroke="#818CF8" stroke-width="2.5"/><circle r="3.5" fill="#818CF8"/>
+        <text y="30">R2</text>
+      </g>
+      <g transform="translate(560 120)">
+        <circle r="8" fill="none" stroke="#F472B6" stroke-width="2"><animate attributeName="r" values="8;26" dur="3s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.7;0" dur="3s" begin="0.8s" repeatCount="indefinite"/></circle>
+        <circle r="11" fill="#0B1026" stroke="#F472B6" stroke-width="2.5"/><circle r="4.5" fill="#F472B6"/>
+        <text y="-20">CORE</text>
+      </g>
+      <g transform="translate(700 230)">
+        <circle r="9" fill="#0B1026" stroke="#818CF8" stroke-width="2.5"/><circle r="3.5" fill="#818CF8"/>
+        <text y="30">SW1</text>
+      </g>
+      <g transform="translate(820 80)">
+        <circle r="9" fill="#0B1026" stroke="#818CF8" stroke-width="2.5"/><circle r="3.5" fill="#818CF8"/>
+        <text y="-18">SW2</text>
+      </g>
+      <g transform="translate(960 180)">
+        <circle r="9" fill="#0B1026" stroke="#34D399" stroke-width="2.5"/><circle r="3.5" fill="#34D399"/>
+        <text y="30">SRV</text>
+      </g>
+      <g transform="translate(1090 100)">
+        <circle r="8" fill="none" stroke="#34D399" stroke-width="2"><animate attributeName="r" values="8;24" dur="2.6s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.7;0" dur="2.6s" begin="1.5s" repeatCount="indefinite"/></circle>
+        <circle r="9" fill="#0B1026" stroke="#34D399" stroke-width="2.5"/><circle r="3.5" fill="#34D399"/>
+        <text y="-18">HOMELAB</text>
+      </g>
+    </g>
+
+    <!-- terminal line, top-left -->
+    <g font-family="ui-monospace, 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="15">
+      <circle cx="30" cy="30" r="5" fill="#F87171"/>
+      <circle cx="48" cy="30" r="5" fill="#FBBF24"/>
+      <circle cx="66" cy="30" r="5" fill="#34D399"/>
+      <text x="86" y="35" fill="#94A3B8">gamezaa007@homelab:~$ <tspan fill="#E2E8F0">traceroute future.network.engineer</tspan><tspan fill="#22D3EE"> ▌<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+    </g>
+
+    <!-- status, bottom-right -->
+    <g font-family="ui-monospace, 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#94A3B8" text-anchor="end">
+      <text x="1170" y="278">status: <tspan fill="#34D399">online</tspan></text>
+      <circle cx="1036" cy="273" r="5" fill="#34D399"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+</svg>
