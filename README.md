@@ -10,9 +10,14 @@
 <!-- ── ส่วนที่ 1: หัวกระดาษ ───────────────────────────────── -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=170&section=header&text=Real%20Game&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Student%20Developer%20%E2%80%A2%20C%2B%2B%20%E2%80%A2%20Python%20%E2%80%A2%20Web&descAlignY=60&descSize=16" width="100%" alt="header" />
-<!-- ✏️ เปลี่ยนชื่อ: แก้ text=Real%20Game  (%20 = เว้นวรรค)
-     ✏️ เปลี่ยนคำโปรย: แก้ desc=...       (%E2%80%A2 = จุด •, %2B = +) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=120&section=header" width="100%" alt="header" />
+
+<!-- ✏️ ชื่อ (ฟอนต์ Chakra Petch พิมพ์ทีละตัว): แก้ข้อความหลัง lines=  ใช้ + แทนเว้นวรรค -->
+<img src="https://readme-typing-svg.demolab.com?font=Chakra+Petch&weight=700&size=46&duration=2000&pause=100000&color=4F46E5&center=true&vCenter=true&repeat=false&width=500&height=70&lines=Real+Game" alt="Real Game" />
+
+<!-- ✏️ คำโปรยที่สลับไปเรื่อย ๆ: แก้ข้อความหลัง lines=  คั่นแต่ละข้อความด้วย ;  ใช้ + แทนเว้นวรรค
+     ✏️ เปลี่ยนฟอนต์: แก้ font=ชื่อฟอนต์จาก fonts.google.com (เช่น Kanit, Mitr, Orbitron) -->
+<img src="https://readme-typing-svg.demolab.com?font=Chakra+Petch&weight=500&size=20&duration=3000&pause=1500&color=06B6D4&center=true&vCenter=true&width=600&height=40&lines=Computer+Science+@+SUT;Future+Network+Engineer;Homelab+Enthusiast" alt="Computer Science @ SUT • Future Network Engineer • Homelab Enthusiast" />
 
 <!-- ✏️ ประโยคแนะนำตัวสั้น ๆ 1 บรรทัด -->
 ### สวัสดีครับ 👋 ผมชื่อ Game — ชอบเขียนโค้ดและสร้างของที่ใช้งานได้จริง
